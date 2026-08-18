@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#191714"/>
+  <defs>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#232019" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+
+  <circle cx="180" cy="315" r="105" fill="none" stroke="#C8A24B" stroke-width="3"/>
+  <circle cx="180" cy="315" r="40" fill="#C8A24B"/>
+
+  <text x="340" y="290" font-family="Georgia, serif" font-size="100" fill="#E9E4DA">Studio N</text>
+  <text x="344" y="360" font-family="'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#C8A24B" letter-spacing="10">JEWELRY ATELIER — OSLO</text>
+
+  <text x="340" y="460" font-family="Georgia, serif" font-style="italic" font-size="30" fill="#CBC4B4">Made to be worn daily.</text>
+  <text x="340" y="505" font-family="'Courier New', monospace" font-size="14" fill="#6E6759" letter-spacing="3">SINCE 2009 · 2 GOLDSMITHS · 100% RECYCLED METAL</text>
+</svg>
