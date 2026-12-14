@@ -945,3 +945,93 @@ ul { list-style: none; }
 .contact-form textarea { min-height: 130px; resize: vertical; }
 
 .form-note { font-size: 0.78rem; color: #97907F; }
+
+/* ── Homepage hero redesign: object panel (033, homepage only) ── */
+
+body.page-home .hero-object {
+  background: var(--coal);
+  min-height: 92vh;
+  display: grid;
+  grid-template-columns: minmax(0, 1.38fr) minmax(300px, 1fr);
+  align-items: stretch;
+  padding-top: 68px;
+  overflow: visible;
+  isolation: auto;
+}
+
+body.page-home .hero-object::after { display: none; }
+
+body.page-home .hero-object .hero-text {
+  display: flex;
+  padding-left: max(var(--pad), calc((100vw - var(--max)) / 2 + var(--pad)));
+  padding-right: clamp(2rem, 4vw, 4rem);
+  padding-top: clamp(2.5rem, 5vw, 4rem);
+  padding-bottom: clamp(2.75rem, 5vw, 4.5rem);
+  min-width: 0;
+}
+
+body.page-home .hero-object .hero-text-inner {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 3rem;
+  width: 100%;
+  max-width: 560px;
+}
+
+body.page-home .hero-object .hero-copy {
+  width: auto;
+  padding-bottom: 0;
+  margin: auto 0;
+}
+
+body.page-home .hero-object .hero-copy h1 { max-width: 12ch; }
+
+body.page-home .materials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 2.75rem;
+  border-top: 1px solid var(--rule-dark);
+  padding-top: 1.35rem;
+}
+
+body.page-home .materials li {
+  font-family: var(--serif);
+  font-size: 1.3rem;
+  font-weight: 400;
+  line-height: 1.2;
+  color: var(--paper);
+}
+
+body.page-home .hero-object .hero-media {
+  position: relative;
+  inset: auto;
+  z-index: auto;
+  min-height: 100%;
+}
+
+body.page-home .hero-object .hero-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.92) saturate(0.95);
+}
+
+@media (max-width: 860px) {
+  body.page-home .hero-object {
+    grid-template-columns: 1fr;
+    min-height: 0;
+  }
+
+  body.page-home .hero-object .hero-text {
+    padding-left: var(--pad);
+    padding-right: var(--pad);
+  }
+
+  body.page-home .hero-object .hero-text-inner { max-width: none; }
+  body.page-home .hero-object .hero-copy { margin: 0; }
+
+  body.page-home .hero-object .hero-media img {
+    height: clamp(300px, 55vw, 420px);
+  }
+}
