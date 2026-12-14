@@ -93,7 +93,7 @@ export function renderFooter() {
       </div>
     </div>
     <div class="footer-bottom">
-      <span class="footer-copy">© 2026 Studio N Gullsmed · Oslo</span>
+      <span class="footer-copy">© 2026 Studio N Gullsmed, Oslo</span>
       <a class="gh-link" href="https://github.com/temidayoxyz/studio-n" target="_blank" rel="noopener noreferrer" aria-label="Studio N on GitHub">
         ${GH_ICON} temidayoxyz/studio-n
       </a>
