@@ -71,14 +71,6 @@ ul { list-style: none; }
   padding-right: var(--pad);
 }
 
-.kicker {
-  font-size: 0.75rem;
-  font-weight: 500;
-  letter-spacing: 0.24em;
-  color: var(--gold);
-  margin-bottom: 1rem;
-}
-
 .lede {
   font-size: 1.02rem;
   color: #B4AD9F;
@@ -490,7 +482,6 @@ ul { list-style: none; }
 
 @media (max-width: 860px) { .atelier-grid { grid-template-columns: 1fr; } }
 
-.section-dark .kicker { color: var(--gold); }
 
 .atelier-copy h2 {
   font-family: var(--serif);
@@ -571,7 +562,6 @@ ul { list-style: none; }
   text-align: center;
 }
 
-.section-stone .kicker { color: #8F6F22; }
 
 .quote-strip blockquote {
   font-family: var(--serif);
@@ -625,7 +615,6 @@ ul { list-style: none; }
   padding-bottom: clamp(4rem, 8vw, 7rem);
 }
 
-.band-copy .kicker { color: #E3C678; }
 
 .band-copy h2 {
   font-family: var(--serif);
@@ -649,8 +638,6 @@ ul { list-style: none; }
   margin: 0 auto;
   text-align: center;
 }
-
-.cta-kicker { color: rgba(25, 23, 20, 0.75); }
 
 .cta-panel h2 {
   font-family: var(--serif);
